@@ -12,4 +12,14 @@ and injects `shim.js`. It only answers requests from the sidebar itself.
 
 Commands: **T3 Sidebar: Reload**, **T3 Sidebar: Pair Again**, **T3 Sidebar: Show Log**.
 
-Build: `npx @vscode/vsce package --skip-license --allow-missing-repository`
+Install the latest release (use `code` or `cursor` in place of `devin-desktop` for those editors):
+
+```
+gh release download -R rosebled/t3-sidebar -p '*.vsix' -O t3-sidebar.vsix --clobber
+devin-desktop --install-extension t3-sidebar.vsix
+```
+
+Build locally: `npx @vscode/vsce package --skip-license --allow-missing-repository`
+
+Release: bump `version` in `package.json`, commit, then tag and push it (`git tag v0.1.9 && git push origin v0.1.9`).
+The Release workflow builds the `.vsix` and attaches it to a GitHub Release.

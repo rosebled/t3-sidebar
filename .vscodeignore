@@ -2,3 +2,4 @@
 *.vsix
 releases/**
 .gitignore
+.github/**
