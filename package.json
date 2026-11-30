@@ -2,8 +2,8 @@
   "name": "t3-sidebar",
   "displayName": "T3 Sidebar",
   "description": "The T3 Code web app in a Cursor/VS Code sidebar, with working copy and paste.",
-  "version": "0.1.8",
-  "publisher": "coledeb",
+  "version": "0.1.9",
+  "publisher": "rosebled",
   "private": true,
   "license": "UNLICENSED",
   "engines": {
