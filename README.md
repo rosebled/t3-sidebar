@@ -28,4 +28,4 @@ The Release workflow builds the `.vsix` and attaches it to a GitHub Release.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](https://github.com/rosebled/t3-sidebar/blob/main/LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
