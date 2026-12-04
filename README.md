@@ -2,6 +2,8 @@
 
 The T3 Code web app in a VS Code (or VS Code-based IDE) side panel, with working copy and paste.
 
+> **Disclaimer:** this is an independent community project. It is not affiliated with, endorsed by or sponsored by T3 Code, T3 Tools Inc. or Ping.gg. The T3 Code name is used only to say what this project works with.
+
 - Opens on startup in its own activity-bar view. Drag it to the secondary sidebar once; Cursor remembers.
 - Signs in automatically the first time by issuing a 5-minute pairing token with the `t3` CLI.
 - Paste: Cmd+V inside the view is routed through the extension's clipboard access.
