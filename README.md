@@ -21,11 +21,11 @@ gh release download -R rosebled/t3-sidebar -p '*.vsix' -O t3-sidebar.vsix --clob
 devin-desktop --install-extension t3-sidebar.vsix
 ```
 
-Build locally: `npx @vscode/vsce package --skip-license --allow-missing-repository`
+Build locally: `npx @vscode/vsce package --allow-missing-repository`
 
 Release: bump `version` in `package.json`, commit, then tag and push it (`git tag v0.1.9 && git push origin v0.1.9`).
 The Release workflow builds the `.vsix` and attaches it to a GitHub Release.
 
-# License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](https://github.com/rosebled/t3-sidebar/blob/main/LICENSE) file for details.
