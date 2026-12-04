@@ -2,7 +2,7 @@
 
 The T3 Code web app in a VS Code (or VS Code-based IDE) side panel, with working copy and paste.
 
-> **Disclaimer:** this is an independent community project. It is not affiliated with, endorsed by or sponsored by T3 Code, T3 Tools Inc. or Ping.gg. The T3 Code name is used only to say what this project works with.
+> **Disclaimer:** this is an independent community project. It is not affiliated with, endorsed by or sponsored by T3 Code, T3 Tools Inc. or Ping.gg.
 
 - Opens on startup in its own activity-bar view. Drag it to the secondary sidebar once; Cursor remembers.
 - Signs in automatically the first time by issuing a 5-minute pairing token with the `t3` CLI.
@@ -25,3 +25,7 @@ Build locally: `npx @vscode/vsce package --skip-license --allow-missing-reposito
 
 Release: bump `version` in `package.json`, commit, then tag and push it (`git tag v0.1.9 && git push origin v0.1.9`).
 The Release workflow builds the `.vsix` and attaches it to a GitHub Release.
+
+# License
+
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/rosebled/t3-sidebar/blob/main/LICENSE) file for details.
